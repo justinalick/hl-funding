@@ -42,7 +42,6 @@ writeFileSync("dist/_headers", `${BASE}/*
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: DENY
-  X-Robots-Tag: noindex
   Strict-Transport-Security: max-age=31536000
 
 ${BASE}/
